@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="25dp"
+    android:background="@color/gmi_background">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/result_title"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/pastel_red"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:textColor="@color/gmi_text"
+        android:padding="25dp"/>
+
+    <Button
+        android:id="@+id/btnApply"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/apply_button"
+        android:textAllCaps="false"
+        android:textColor="@color/gmi_white"
+        android:backgroundTint="@color/pastel_blue"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/back_button"
+        android:textAllCaps="false"
+        android:textColor="@color/gmi_white"
+        android:backgroundTint="@color/pastel_red"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

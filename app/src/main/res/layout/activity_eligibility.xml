@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gmi_bg_light"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Eligibility Checker"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/gmi_blue"
+            android:gravity="center"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Check your qualification for GMI programmes."
+            android:textSize="15sp"
+            android:textColor="@color/gmi_text_muted"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Programme"
+            android:textStyle="bold"
+            android:textColor="@color/gmi_blue"
+            android:textSize="17sp" />
+
+        <Spinner
+            android:id="@+id/spProgram"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/program_options"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Qualification"
+            android:textStyle="bold"
+            android:textColor="@color/gmi_blue"
+            android:textSize="17sp" />
+
+        <Spinner
+            android:id="@+id/spQualification"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/qualification_options"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SPM Results"
+            android:textSize="19sp"
+            android:textColor="@color/gmi_blue"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select the grade for each subject."
+            android:textColor="@color/gmi_text_muted"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Mathematics -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mathematics"
+            android:textColor="@color/gmi_text_dark" />
+
+        <Spinner
+            android:id="@+id/spMath"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/grade_options"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Additional Mathematics -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Additional Mathematics"
+            android:textColor="@color/gmi_text_dark" />
+
+        <Spinner
+            android:id="@+id/spAdditionalMath"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/grade_options"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Physics -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Physics"
+            android:textColor="@color/gmi_text_dark" />
+
+        <Spinner
+            android:id="@+id/spPhysics"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/grade_options"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Chemistry -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chemistry"
+            android:textColor="@color/gmi_text_dark" />
+
+        <Spinner
+            android:id="@+id/spChemistry"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/grade_options"
+            android:layout_marginBottom="10dp" />
+
+        <!-- English -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="English"
+            android:textColor="@color/gmi_text_dark" />
+
+        <Spinner
+            android:id="@+id/spEnglish"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/grade_options"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Other Subjects -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Other Subjects"
+            android:textSize="19sp"
+            android:textColor="@color/gmi_blue"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/otherSubjectsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnAddSubject"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="+ Add More Subject"
+            android:backgroundTint="@color/gmi_blue_light"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Other Qualification -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Other Qualification"
+            android:textSize="19sp"
+            android:textColor="@color/gmi_blue"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCGPA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Certificate CGPA (if applicable)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btnCheck"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Check Eligibility"
+            android:backgroundTint="@color/gmi_blue"
+            android:textColor="@color/white"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Back to Home"
+            android:backgroundTint="@color/gmi_blue_dark"
+            android:textColor="@color/white"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/gmi_blue"
+            android:gravity="center"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/btnApply"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Apply Online"
+            android:backgroundTint="@color/gmi_red"
+            android:textColor="@color/white"
+            android:visibility="gone"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>

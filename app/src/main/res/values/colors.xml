@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- GMI Blue, Red, White Palette -->
+    <color name="gmi_blue">#123B70</color>
+    <color name="gmi_blue_dark">#0B2548</color>
+    <color name="gmi_blue_light">#1D559E</color>
+    <color name="gmi_red">#E53935</color>
+    <color name="gmi_red_dark">#B71C1C</color>
+    <color name="gmi_bg_light">#F4F7FB</color>
+    <color name="gmi_text_dark">#1F2937</color>
+    <color name="gmi_text_muted">#4B5563</color>
+</resources>

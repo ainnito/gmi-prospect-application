@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">GMI Prospect</string>
+
+    <!-- Programme Options -->
+    <string-array name="program_options">
+        <item>Diploma Engineering</item>
+        <item>Diploma Computing</item>
+        <item>Diploma Creative Multimedia</item>
+        <item>GAPP</item>
+        <item>GUFP</item>
+    </string-array>
+
+    <!-- Qualification Options -->
+    <string-array name="qualification_options">
+        <item>SPM</item>
+        <item>Certificate / SKM Level 3</item>
+    </string-array>
+
+    <!-- Grade Options -->
+    <string-array name="grade_options">
+        <item>Select Grade</item>
+        <item>A+</item>
+        <item>A</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B</item>
+        <item>C+</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>G</item>
+    </string-array>
+
+</resources>
